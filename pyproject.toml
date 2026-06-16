@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "calb-dml-lo2ln"
+version = "0.1.0"
+description = "Installable LO2LN-derived framework with CIL-balanced loss, distribution margin loss, and adaptive loss balancing for medical class-incremental learning."
+readme = "README.md"
+requires-python = ">=3.8"
+license = {text = "Research use only. Based on the uploaded LO2LN codebase."}
+authors = [{name = "CALB-DML LO2LN Contributors"}]
+keywords = ["continual-learning", "class-incremental-learning", "medical-imaging", "LO2LN", "adaptive-loss"]
+dependencies = [
+  "numpy",
+  "torch",
+  "torchvision",
+  "scikit-learn",
+  "PyYAML",
+  "tqdm",
+  "matplotlib",
+  "Pillow",
+  "pandas"
+]
+
+[project.scripts]
+calb-dml-train = "inclearn.__main__:main"
+calb-dml-scenarios = "scripts.run_scenarios:main"
+calb-dml-summarize = "scripts.summarize_results:main"
+
+[tool.setuptools]
+packages = ["inclearn", "inclearn.convnet", "inclearn.lib", "inclearn.lib.data", "inclearn.lib.loops", "inclearn.lib.losses", "inclearn.lib.network", "inclearn.models", "scripts"]
+
+[tool.setuptools.package-data]
+"*" = ["*.yaml", "*.yml", "*.json", "*.csv", "*.md"]
