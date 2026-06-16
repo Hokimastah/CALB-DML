@@ -9,13 +9,3 @@ ham10000_3plus1_cbdm_fixed,ham10000,3plus1,cbdm_fixed,options/calb_dml/ham10000/
 ham10000_3plus1_calb_kd,ham10000,3plus1,calb_kd,options/calb_dml/ham10000/calb_kd.yaml,options/calb_dml/settings/ham10000_3plus1.yaml,options/data/ham10000_3orders.yaml
 ham10000_3plus1_calb_kd_dm,ham10000,3plus1,calb_kd_dm,options/calb_dml/ham10000/calb_kd_dm.yaml,options/calb_dml/settings/ham10000_3plus1.yaml,options/data/ham10000_3orders.yaml
 ham10000_3plus1_calb_full,ham10000,3plus1,calb_full,options/calb_dml/ham10000/calb_full.yaml,options/calb_dml/settings/ham10000_3plus1.yaml,options/data/ham10000_3orders.yaml
-colorectal_4plus2_lo2ln_baseline,colorectal,4plus2,lo2ln_baseline,options/calb_dml/colorectal/lo2ln_baseline.yaml,options/calb_dml/settings/colorectal_4plus2.yaml,options/data/colorectal_3orders.yaml
-colorectal_4plus2_cbdm_fixed,colorectal,4plus2,cbdm_fixed,options/calb_dml/colorectal/cbdm_fixed.yaml,options/calb_dml/settings/colorectal_4plus2.yaml,options/data/colorectal_3orders.yaml
-colorectal_4plus2_calb_kd,colorectal,4plus2,calb_kd,options/calb_dml/colorectal/calb_kd.yaml,options/calb_dml/settings/colorectal_4plus2.yaml,options/data/colorectal_3orders.yaml
-colorectal_4plus2_calb_kd_dm,colorectal,4plus2,calb_kd_dm,options/calb_dml/colorectal/calb_kd_dm.yaml,options/calb_dml/settings/colorectal_4plus2.yaml,options/data/colorectal_3orders.yaml
-colorectal_4plus2_calb_full,colorectal,4plus2,calb_full,options/calb_dml/colorectal/calb_full.yaml,options/calb_dml/settings/colorectal_4plus2.yaml,options/data/colorectal_3orders.yaml
-colorectal_4plus1_lo2ln_baseline,colorectal,4plus1,lo2ln_baseline,options/calb_dml/colorectal/lo2ln_baseline.yaml,options/calb_dml/settings/colorectal_4plus1.yaml,options/data/colorectal_3orders.yaml
-colorectal_4plus1_cbdm_fixed,colorectal,4plus1,cbdm_fixed,options/calb_dml/colorectal/cbdm_fixed.yaml,options/calb_dml/settings/colorectal_4plus1.yaml,options/data/colorectal_3orders.yaml
-colorectal_4plus1_calb_kd,colorectal,4plus1,calb_kd,options/calb_dml/colorectal/calb_kd.yaml,options/calb_dml/settings/colorectal_4plus1.yaml,options/data/colorectal_3orders.yaml
-colorectal_4plus1_calb_kd_dm,colorectal,4plus1,calb_kd_dm,options/calb_dml/colorectal/calb_kd_dm.yaml,options/calb_dml/settings/colorectal_4plus1.yaml,options/data/colorectal_3orders.yaml
-colorectal_4plus1_calb_full,colorectal,4plus1,calb_full,options/calb_dml/colorectal/calb_full.yaml,options/calb_dml/settings/colorectal_4plus1.yaml,options/data/colorectal_3orders.yaml
